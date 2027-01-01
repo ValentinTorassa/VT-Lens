@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.3.1 - 2026-12-31
+
+Security update. No new features.
+
+- Update the libraries with published advisories: `zbus` and `zvariant`, used on
+  Linux to talk to the keyring (RUSTSEC-2026-0724, RUSTSEC-2026-0740 and
+  RUSTSEC-2026-0741), `serde_json` (RUSTSEC-2026-0649 and RUSTSEC-2026-0650) and
+  `url` (RUSTSEC-2026-0592).
+- Update the other Rust dependencies.
+
 ## 0.3.0 - 2026-10-23
 
 - Compare two fixed process and socket captures: new and ended processes,
